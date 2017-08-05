@@ -36,7 +36,10 @@
 |begin_time|String|开始答题时间|
 |submit_time|String|提交时间|
 ----
-### 考生答案 exam_instance_option
+### 考生答案 exam_instance_answer
 |字段|类型|描述|
 |-|:-| -:|
-||||
+|id|int|ID|
+|exam_id|int|exam_id|
+|exam_option_id|int|exam_option_id|
+----
